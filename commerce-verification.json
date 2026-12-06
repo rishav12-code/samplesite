@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "All 14 category previews: text, colour, sizes, MOQ and quantity tiers",
+    "Logo upload, expanded preview, server design save, pill cart feedback and persistence",
+    "Product quick-view popup, live editing and keyboard dismissal",
+    "Responsive product / buy capsule: 375–1536px, no horizontal overflow",
+    "Admin login persists; real product saves, invalid price rejection, visibility synced to storefront",
+    "Orders update to tracking, CSV report downloads, settings publish and logout",
+    "No browser JavaScript errors"
+  ],
+  "errors": [],
+  "fixtureCleanup": {
+    "products": [
+      89
+    ],
+    "orders": [
+      21
+    ],
+    "customizations": [
+      20
+    ]
+  },
+  "success": true
+}

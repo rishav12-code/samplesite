@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "Dark logo is re-inked to white on the black product automatically",
+    "Same logo keeps its own colour on the light product",
+    "Auto-contrast can be turned off and back on",
+    "Full-screen confetti celebration with order number, payment badge and cylindrical track button",
+    "Track order capsule lands on live order tracking",
+    "Cart cleared after the order was placed",
+    "No browser JavaScript errors during the celebration flow"
+  ],
+  "errors": [],
+  "cleanup": {
+    "orders": [
+      "PP-20261203-9765"
+    ],
+    "otpPhones": [
+      "9001230042"
+    ]
+  },
+  "success": true
+}
